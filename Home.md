@@ -4,6 +4,6 @@
 * Optional
   * [Git](https://git-scm.com/)
   * [Postman](https://www.postman.com/)
-  * [Performance testing]
+  * Performance testing
     * [Gatling](https://gatling.io/open-source/)
     * [Apache JMeter](https://jmeter.apache.org/)
